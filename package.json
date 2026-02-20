@@ -1,0 +1,24 @@
+{
+  "name": "mon-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio personnel basé sur Vite et TailwindCSS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "vite",
+    "tailwindcss",
+    "frontend"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^7.3.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.4.0",
+    "vite-plugin-imagemin": "^0.1.0"
+  }
+}
